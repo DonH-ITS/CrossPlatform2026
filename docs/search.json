@@ -4,7 +4,7 @@
     "href": "lectures.html",
     "title": "Lecture Slides",
     "section": "",
-    "text": "Week 1 Introduction\n\n\nIntroduction to Module and C# Crash Course\n\n\n\n\n\n\n\n\n\nWeek 2 .NET MAUI and XAML\n\n\nNET MAUI and XAML for NET MAUI\n\n\n\n\n\n\n\n\n\nWeek 3 Event-Driven Programming\n\n\nEvent-Driven Programming in .NET MAUI\n\n\n\n\n\n\n\n\n\nWeek 4 Threads, Async/Await and Animations\n\n\nThreads, asynchronous programming and animations in .NET MAUI\n\n\n\n\n\n\n\n\n\nWeek 5 Persistence and Resources\n\n\nPersistence (Preferences), Resources (Images)\n\n\n\n\n\n\n\n\n\nWeek 6 Lists Files Lifecycle JSON\n\n\nC# Lists, File Reading/Writing, Net Maui Page Lifecycle, JSON\n\n\n\n\n\n\n\n\n\nWeek 7 GitHub Resources and Data Binding\n\n\nGitHub with Visual Studio, shared resources and styles in .NET MAUI, and introductory data binding\n\n\n\n\n\n\n\n\n\nWeek 8 MVVM, Web APIs and Custom Events\n\n\nInterfaces, the MVVM pattern, Commands, ObservableCollection, and retrieving data from a web API, custom Events\n\n\n\n\n\n\n\n\n\nWeek 9 Multi-page Applications and Navigation\n\n\nCreating multiple pages, navigating with Shell, passing data between pages, copying objects, and sharing application objects\n\n\n\n\n\n\n\n\n\nWeek 10 - Navigation, Events, File Picker, Audio\n\n\nShell navigation, custom events, FilePicker, audio and debugging in .NET MAUI\n\n\n\n\n\nNo matching items"
+    "text": "Week 1 Introduction\n\n\nIntroduction to Module and C# Crash Course\n\n\n\n\n\n\n\n\n\nWeek 2 .NET MAUI and XAML\n\n\nNET MAUI and XAML for NET MAUI\n\n\n\n\n\n\n\n\n\nWeek 3 Event-Driven Programming\n\n\nEvent-Driven Programming in .NET MAUI\n\n\n\n\n\n\n\n\n\nWeek 4 Threads, Async/Await and Animations\n\n\nThreads, asynchronous programming and animations in .NET MAUI\n\n\n\n\n\n\n\n\n\nWeek 5 Persistence and Resources\n\n\nPersistence (Preferences), Resources (Images)\n\n\n\n\n\n\n\n\n\nWeek 6 Lists Files Lifecycle JSON\n\n\nC# Lists, File Reading/Writing, Net Maui Page Lifecycle, JSON\n\n\n\n\n\n\n\n\n\nWeek 7 GitHub Resources and Data Binding\n\n\nGitHub with Visual Studio, shared resources and styles in .NET MAUI, and introductory data binding\n\n\n\n\n\n\n\n\n\nWeek 8 MVVM, Web APIs and Custom Events\n\n\nInterfaces, the MVVM pattern, Commands, ObservableCollection, and retrieving data from a web API, custom Events\n\n\n\n\n\n\n\n\n\nWeek 9 Multi-page Applications and Navigation\n\n\nCreating multiple pages, navigating with Shell, passing data between pages, copying objects, and sharing application objects\n\n\n\n\n\n\n\n\n\nWeek 10 - Navigation, Events, File Picker, Audio\n\n\nShell navigation, custom events, FilePicker, audio and debugging in .NET MAUI\n\n\n\n\n\n\n\n\n\nWeek 11 - Debugging and Windows Deployment\n\n\nDebugging in .NET MAUI and Windows Deployment\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "lectures/Week8/Week8.html#last-week",
@@ -4485,5 +4485,117 @@
     "title": "Week 9 Multi-page Applications and Navigation",
     "section": "Passing constructor values from XAML",
     "text": "Passing constructor values from XAML\nIn AppShell.xaml, x:Arguments supplies the constructor values:\n&lt;TabBar&gt;\n    &lt;ShellContent Title=\"Work\" Route=\"work\"&gt;\n        &lt;local:NotesPage&gt;\n            &lt;x:Arguments&gt;\n                &lt;x:String&gt;Work&lt;/x:String&gt;\n            &lt;/x:Arguments&gt;\n        &lt;/local:NotesPage&gt;\n    &lt;/ShellContent&gt;\n    &lt;ShellContent Title=\"Personal\" Route=\"personal\"&gt;\n        &lt;local:NotesPage&gt;\n            &lt;x:Arguments&gt;\n                &lt;x:String&gt;Personal&lt;/x:String&gt;\n            &lt;/x:Arguments&gt;\n        &lt;/local:NotesPage&gt;\n    &lt;/ShellContent&gt;\n&lt;/TabBar&gt;\n\nThe arguments are matched to the constructor by type and order.\nA mismatch is not a compile error. The app fails when it runs."
+  },
+  {
+    "objectID": "lectures/Week11/Week11.html#what-is-debugging",
+    "href": "lectures/Week11/Week11.html#what-is-debugging",
+    "title": "Week 11 - Debugging and Windows Deployment",
+    "section": "What Is Debugging?",
+    "text": "What Is Debugging?\nDebugging is the process of identifying and fixing problems in our code.\nNot all problems are compilation errors:\n\nCompilation errors: The code cannot compile.\nRuntime errors: Something goes wrong while the program executes.\nLogic errors: The program runs, but does not do what we intended.\n\nThe debugger helps us investigate runtime and logic errors."
+  },
+  {
+    "objectID": "lectures/Week11/Week11.html#breakpoints",
+    "href": "lectures/Week11/Week11.html#breakpoints",
+    "title": "Week 11 - Debugging and Windows Deployment",
+    "section": "Breakpoints",
+    "text": "Breakpoints\nA breakpoint pauses program execution at a particular line of code.\nIn Visual Studio:\n\nClick in the left margin beside a line of code.\nA breakpoint marker appears.\nRun the application in Debug mode.\nExecution pauses when it reaches that line.\n\nLet’s look at this in a live demonstration."
+  },
+  {
+    "objectID": "lectures/Week11/Week11.html#inspecting-variables",
+    "href": "lectures/Week11/Week11.html#inspecting-variables",
+    "title": "Week 11 - Debugging and Windows Deployment",
+    "section": "Inspecting Variables",
+    "text": "Inspecting Variables\nWhen the program pauses, we can inspect its current state.\n\nHover: Move the mouse over a variable to see its current value.\nLocals: See the variables available in the current scope.\nWatch: Monitor specific variables or expressions.\nCall Stack: See how execution reached the current method."
+  },
+  {
+    "objectID": "lectures/Week11/Week11.html#stepping-through-code",
+    "href": "lectures/Week11/Week11.html#stepping-through-code",
+    "title": "Week 11 - Debugging and Windows Deployment",
+    "section": "Stepping Through Code",
+    "text": "Stepping Through Code\nWhile execution is paused, we can control how it proceeds.\n\nStep Over (F10): Execute the current line without entering a called method.\nStep Into (F11): Enter the method being called.\nStep Out (Shift+F11): Finish the current method and return to its caller.\nContinue (F5): Resume execution until the next breakpoint."
+  },
+  {
+    "objectID": "lectures/Week11/Week11.html#example-a-loop",
+    "href": "lectures/Week11/Week11.html#example-a-loop",
+    "title": "Week 11 - Debugging and Windows Deployment",
+    "section": "Example: A Loop",
+    "text": "Example: A Loop\nint result = 0;\n\nfor (int i = 0; i &lt;= 10; i++)\n{\n    result += i;\n}\nSet a breakpoint inside the loop.\n\nWhat is i on the first iteration?\nWhat is result before and after the addition?\nHow many times does the loop execute?\nWhen does the loop stop?\n\nStep through the code rather than guessing!"
+  },
+  {
+    "objectID": "lectures/Week11/Week11.html#conditional-breakpoints",
+    "href": "lectures/Week11/Week11.html#conditional-breakpoints",
+    "title": "Week 11 - Debugging and Windows Deployment",
+    "section": "Conditional Breakpoints",
+    "text": "Conditional Breakpoints\nA conditional breakpoint only pauses when a specified condition is true.\nFor example, inside a loop, we could set the condition:\ni == 5\nThe debugger will only pause when i is equal to 5.\nUseful when:\n\nA loop runs many times.\nA problem only occurs for a particular value.\nWe don’t want to pause on every iteration."
+  },
+  {
+    "objectID": "lectures/Week11/Week11.html#when-the-app-crashes",
+    "href": "lectures/Week11/Week11.html#when-the-app-crashes",
+    "title": "Week 11 - Debugging and Windows Deployment",
+    "section": "When the App Crashes",
+    "text": "When the App Crashes\nIf an unhandled exception occurs while debugging, Visual Studio stops on the line that threw it and shows the Exception Helper.\n\nThe exception type and message tell us what went wrong.\nThe highlighted line shows where it happened.\nThe Call Stack shows how we got there.\n\nRead the message before changing any code."
+  },
+  {
+    "objectID": "lectures/Week11/Week11.html#debugging-demonstration",
+    "href": "lectures/Week11/Week11.html#debugging-demonstration",
+    "title": "Week 11 - Debugging and Windows Deployment",
+    "section": "Debugging Demonstration",
+    "text": "Debugging Demonstration\nLet’s deliberately introduce a logic error into a small piece of code.\n\nPredict what the code will do.\nSet a breakpoint.\nRun the application.\nInspect the variables.\nStep through the code.\nFind and correct the problem.\n\nThe debugger shows us what the program is actually doing, rather than what we think it is doing."
+  },
+  {
+    "objectID": "lectures/Week11/Week11.html#getting-the-app-to-other-users",
+    "href": "lectures/Week11/Week11.html#getting-the-app-to-other-users",
+    "title": "Week 11 - Debugging and Windows Deployment",
+    "section": "Getting the App to Other Users",
+    "text": "Getting the App to Other Users\n\nOnce an application is developed, we need a version that can be shared with other users.\nThe process depends on the target platform:\n\nWindows: WinUI desktop application\nAndroid: APK or AAB package\n\nMac and iOS have their own distribution processes, which we won’t cover."
+  },
+  {
+    "objectID": "lectures/Week11/Week11.html#debug-vs-release-builds",
+    "href": "lectures/Week11/Week11.html#debug-vs-release-builds",
+    "title": "Week 11 - Debugging and Windows Deployment",
+    "section": "Debug vs Release Builds",
+    "text": "Debug vs Release Builds\n\n\n\nDebug\nRelease\n\n\n\n\nUsed during development\nUsed for distribution\n\n\nSupports debugging and Hot Reload\nOptimised for execution\n\n\nLarger and slower\nGenerally smaller and faster\n\n\n\nUse Release when preparing an application for distribution."
+  },
+  {
+    "objectID": "lectures/Week11/Week11.html#how-windows-maui-apps-run",
+    "href": "lectures/Week11/Week11.html#how-windows-maui-apps-run",
+    "title": "Week 11 - Debugging and Windows Deployment",
+    "section": "How Windows MAUI Apps Run",
+    "text": "How Windows MAUI Apps Run\n\nA .NET MAUI Windows application is a WinUI 3 desktop application.\nThe application consists of:\n\nAn executable (.exe)\nRequired .NET and Windows App SDK assemblies\nResources and supporting files\n\nNew .NET MAUI projects are unpackaged by default (WindowsPackageType is None in the .csproj), so the app is just a folder of files that we can copy to another computer."
+  },
+  {
+    "objectID": "lectures/Week11/Week11.html#producing-a-windows-build",
+    "href": "lectures/Week11/Week11.html#producing-a-windows-build",
+    "title": "Week 11 - Debugging and Windows Deployment",
+    "section": "Producing a Windows Build",
+    "text": "Producing a Windows Build\nFor distribution, we publish rather than simply build.\nIn Visual Studio, open the terminal (View → Terminal), make sure it is in the project folder (the one containing the .csproj), and run:\ndotnet publish -f net10.0-windows10.0.19041.0 -c Release\nThe output folder will be similar to:\nbin/Release/net10.0-windows10.0.19041.0/\n    win-x64/publish/\nThe exact Windows target framework version may differ."
+  },
+  {
+    "objectID": "lectures/Week11/Week11.html#the-publish-folder",
+    "href": "lectures/Week11/Week11.html#the-publish-folder",
+    "title": "Week 11 - Debugging and Windows Deployment",
+    "section": "The publish Folder",
+    "text": "The publish Folder\n\nThe win-x64 folder above it is the ordinary build output. It looks similar, but it is not the one to share.\nThe publish folder contains the .exe, the assemblies it needs, and your resources (images, fonts, sounds).\nThe assemblies in publish have been processed for distribution, so they differ in size from the build output."
+  },
+  {
+    "objectID": "lectures/Week11/Week11.html#sharing-the-application",
+    "href": "lectures/Week11/Week11.html#sharing-the-application",
+    "title": "Week 11 - Debugging and Windows Deployment",
+    "section": "Sharing the Application",
+    "text": "Sharing the Application\n\nZip the entire publish folder.\nShare the ZIP file with the user.\nThe user extracts the folder and runs the .exe file.\n\nImportant: Do not share just the .exe file. The other files in the folder are also required."
+  },
+  {
+    "objectID": "lectures/Week11/Week11.html#running-on-another-computer",
+    "href": "lectures/Week11/Week11.html#running-on-another-computer",
+    "title": "Week 11 - Debugging and Windows Deployment",
+    "section": "Running on Another Computer",
+    "text": "Running on Another Computer\nThere are a couple of things that can prevent the application from running.\nMissing .NET Runtime\n\nThis publishing approach does not include the .NET runtime.\nThe target computer must have the appropriate .NET runtime installed.\nThe Windows App SDK files are already included in the folder.\n\nWindows SmartScreen\n\nWindows may display an Unknown publisher warning.\nThis happens because the application has not been digitally signed.\nFor an application you trust, select More info → Run anyway."
+  },
+  {
+    "objectID": "lectures/Week11/Week11.html#distributing-android-applications",
+    "href": "lectures/Week11/Week11.html#distributing-android-applications",
+    "title": "Week 11 - Debugging and Windows Deployment",
+    "section": "Distributing Android Applications",
+    "text": "Distributing Android Applications\nAndroid applications are distributed using APK or AAB packages.\n\nAPK: An installable Android application package.\nAAB: An Android App Bundle, normally uploaded to Google Play for distribution.\n\nVisual Studio supports publishing Android applications directly.\nFor further information, see:\nPublish a .NET MAUI Android app"
   }
 ]
